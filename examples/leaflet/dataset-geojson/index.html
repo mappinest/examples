@@ -17,7 +17,6 @@
   <script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
   <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.3/leaflet-maplibre-gl.js"></script>
   <script>
-    
     const apiKey = 'YOUR_MAPPINEST_KEY';
     const datasetId = 'mappinest.world-cities';
     const map = L.map('map').setView([20, 0], 2);
@@ -37,6 +36,7 @@
       }
 
       const layer = L.geoJSON(await response.json(), {
+        attribution: '<a href="https://www.mappinest.com">Mappinest</a>',
         pointToLayer: (_feature, latlng) => L.circleMarker(latlng, {
           radius: 6,
           color: '#ffffff',

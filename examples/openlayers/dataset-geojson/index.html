@@ -44,7 +44,10 @@
       const features = new ol.format.GeoJSON().readFeatures(dataset, {
         featureProjection: 'EPSG:3857'
       });
-      const source = new ol.source.Vector({ features });
+      const source = new ol.source.Vector({
+        features,
+        attributions: '<a href="https://www.mappinest.com">Mappinest</a>'
+      });
 
       map.addLayer(new ol.layer.Vector({
         source,

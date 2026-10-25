@@ -37,7 +37,8 @@
 
       map.addSource('mappinest-dataset', {
         type: 'geojson',
-        data: await response.json()
+        data: await response.json(),
+        attribution: '<a href="https://www.mappinest.com">Mappinest</a>'
       });
 
       map.addLayer({

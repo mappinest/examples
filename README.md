@@ -33,14 +33,24 @@ Start the local preview server:
 npm run dev
 ```
 
-Open one of the example folders from the Vite local server. Get a free Mappinest API key from [API Keys & Access](https://www.mappinest.com/console/keys), then replace `YOUR_MAPPINEST_KEY`.
+Open one of the example folders from the Vite local server, then add your API key as described in [API keys](#api-keys).
 
 The examples use public Mappinest samples. `mappinest.COUNTIES` is a vector tileset, `mappinest.countries-raster` is a raster tileset, and `mappinest.world-cities` is a dataset. Any valid API key can read them. Replace the sample IDs with your own tileset or Dataset IDs to load your data.
 
 ## API keys
 
-Replace `YOUR_MAPPINEST_KEY` with your API key from the [Mappinest Console](https://www.mappinest.com/console/keys).
+Get a free API key from [API Keys & Access](https://www.mappinest.com/console/keys) and replace `YOUR_MAPPINEST_KEY` with it.
 Restrict browser keys to your application's domains and include `localhost` when testing locally.
+
+## Show that you use Mappinest
+
+[![Mappinest](https://www.mappinest.com/badges/mappinest-light.svg)](https://www.mappinest.com)
+
+Add a badge to your README or website. Copy Markdown, HTML, and more badge variants from [Built with Mappinest](https://www.mappinest.com/built-with). On the Free plan, a visible Mappinest credit is required. See the [attribution rules](https://www.mappinest.com/copyright#mappinest-attribution) for what to add in each setup.
+
+```md
+[![Mappinest](https://www.mappinest.com/badges/mappinest-light.svg)](https://www.mappinest.com)
+```
 
 ## Documentation
 
