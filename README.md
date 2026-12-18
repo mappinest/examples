@@ -14,10 +14,12 @@ These examples show the three main integration paths:
 
 | Map client | Examples |
 | --- | --- |
-| MapLibre GL JS | [Map style](examples/maplibre-gl-js/stylejson-map-style/index.html) · [Vector tiles](examples/maplibre-gl-js/uploaded-vector-tileset/index.html) · [Raster tiles](examples/maplibre-gl-js/uploaded-raster-tileset/index.html) · [GeoJSON dataset](examples/maplibre-gl-js/dataset-geojson/index.html) |
+| MapLibre GL JS | [Map style](examples/maplibre-gl-js/stylejson-map-style/index.html) · [Label language](examples/maplibre-gl-js/map-label-language/index.html) · [Vector tiles](examples/maplibre-gl-js/uploaded-vector-tileset/index.html) · [Raster tiles](examples/maplibre-gl-js/uploaded-raster-tileset/index.html) · [GeoJSON dataset](examples/maplibre-gl-js/dataset-geojson/index.html) |
 | Mapbox GL JS | [Map style](examples/mapbox-gl-js/stylejson-map-style/index.html) · [Vector tiles](examples/mapbox-gl-js/uploaded-vector-tileset/index.html) · [Raster tiles](examples/mapbox-gl-js/uploaded-raster-tileset/index.html) · [GeoJSON dataset](examples/mapbox-gl-js/dataset-geojson/index.html) |
 | OpenLayers | [Map style](examples/openlayers/stylejson-map-style/index.html) · [Vector tiles](examples/openlayers/uploaded-vector-tileset/index.html) · [Raster tiles](examples/openlayers/uploaded-raster-tileset/index.html) · [GeoJSON dataset](examples/openlayers/dataset-geojson/index.html) |
 | Leaflet | [Map style](examples/leaflet/stylejson-map-style/index.html) · [Vector tiles](examples/leaflet/uploaded-vector-tileset/index.html) · [VectorGrid](examples/leaflet/leaflet-vectorgrid/index.html) · [Raster tiles](examples/leaflet/uploaded-raster-tileset/index.html) · [GeoJSON dataset](examples/leaflet/dataset-geojson/index.html) |
+
+The [MapLibre label language guide](https://www.mappinest.com/docs/guides/maplibre-gl-js/map-label-language) shows how to request Spanish place names with `lang=es`. Change `lang` to `local` in the example to compare local names.
 
 ## Run locally
 
